@@ -1,2 +1,5 @@
-# Spring-boot-CRUD-Example
-An example of a CRUD repository created in Spring Boot version 3.0.3
+# Spring Boot CRUD Example
+
+![Theme graphic](assets/theme.svg)
+
+A simple Spring Boot 3.0.3 CRUD application demonstrating REST-style database operations.
